@@ -18,7 +18,14 @@ const addToDb = id => {
   updateDb(shopping_cart);
 }
 
-const getDb = () => localStorage.getItem('shopping_cart');
+const getDb = () => {
+  const db = localStorage.getItem('shopping_cart')
+  if(db){
+    localStorage.setItem('shopping_cart', JSON.stringify([]));
+    return localStorage.getItem('shopping_cart');
+  }
+  return db;
+};
 const updateDb = cart => {
   localStorage.setItem('shopping_cart', JSON.stringify(cart));
 }
