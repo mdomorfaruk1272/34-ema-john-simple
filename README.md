@@ -1,1 +1,1 @@
-# 34-7 Component layout, use flexbox, setup area container
+# 34-8 Product Component, send dynamic data by props
