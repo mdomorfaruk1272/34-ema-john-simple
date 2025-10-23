@@ -1,14 +1,15 @@
-# 34-10 Install third party library, font awesome, react-fontawesome
+# 34-11 Pass eventhandler to child component and handle event
 
-## For using font awesome we need to install 3 package: 
-## 1. react-fontawesome ==> npm i --save @fortawesome/react-fontawesome@latest -> it is a font awesome component
-## 2. fontawesome-svg-core ==> npm i --save @fortawesome/fontawesome-svg-core
-## 3. icon package ==> npm i --save @fortawesome/free-solid-svg-icons
+## We will declear event handler function there where are state is decleared. 
+## we can pass parent to child event handler
+### ==> function Shop(){ // Parent
+###         const [products, setProducts] = useState([]);
+###         function handleAddProduct(product){
+###             console.log(product);
+###         }
+###         return (<Product handleAddProduct={handleAddProduct} product={products[0]}></Product>)
+###     }
 
-## For Display Icon use FontAwesomeIcon {} Component of '@fortawesome/react-fontawesome'
-## import {} favorite icon from '@fortawesome/free-solid-svg-icons'
-## add this icon on the icon attribute of FontAwesomeIcon component
-
-## ==> import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-## ==> import { faShoppingCart } from '@fortawesome/free-solid-svg-icons';
-## ==> <FontAwesomeIcon icon={faShoppingCart}></FontAwesomeIcon>
+### ==> function Product(props){ // Child
+###         return(<button onClick={() => props.handleAddProduct(props.product)}>)
+###     }

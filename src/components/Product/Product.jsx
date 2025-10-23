@@ -3,8 +3,17 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faShoppingCart } from '@fortawesome/free-solid-svg-icons';
 
 const Product = (props) => {
-    console.log(props.product);
-    const { img, name, seller, price, stock } = props.product;
+    console.log(props.handleAddProduct);
+    const { img, name, seller, price, stock, key } = props.product;
+
+    function add(a, b){
+        return a + b;
+    }
+
+    function abc(){
+        return add(2, 3);
+    }
+    
     return (
         <div className='product'>
             <div>
@@ -16,7 +25,10 @@ const Product = (props) => {
                 <p><small>By: {seller}</small></p>
                 <p>${price}</p>
                 <p><small>Only {stock} left in stock - Order soon</small></p>
-                <button className='main-button'><FontAwesomeIcon icon={faShoppingCart}></FontAwesomeIcon>  add to cart</button>
+                <button 
+                className='main-button'
+                onClick={() => props.handleAddProduct(props.product)}
+                ><FontAwesomeIcon icon={faShoppingCart}></FontAwesomeIcon>  add to cart</button>
             </div>
         </div>
     );
