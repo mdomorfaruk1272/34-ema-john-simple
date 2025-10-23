@@ -4,15 +4,7 @@ import { faShoppingCart } from '@fortawesome/free-solid-svg-icons';
 
 const Product = (props) => {
     console.log(props.handleAddProduct);
-    const { img, name, seller, price, stock, key } = props.product;
-
-    function add(a, b){
-        return a + b;
-    }
-
-    function abc(){
-        return add(2, 3);
-    }
+    const { img, name, seller, price, stock } = props.product;
     
     return (
         <div className='product'>
