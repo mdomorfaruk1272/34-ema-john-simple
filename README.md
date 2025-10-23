@@ -1,1 +1,1 @@
-# 34-8 Product Component, send dynamic data by props
+# 34-9 Display more information in the Product Component
