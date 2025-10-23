@@ -1,1 +1,1 @@
-# 34-12 Cart state setup and update cart state on add to cart button click
+# 34-13 Total Product price, shipping cost, Tax and total price

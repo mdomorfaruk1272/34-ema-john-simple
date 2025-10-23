@@ -3,7 +3,7 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faShoppingCart } from '@fortawesome/free-solid-svg-icons';
 
 const Product = (props) => {
-    console.log(props.handleAddProduct);
+    // console.log(props.handleAddProduct);
     const { img, name, seller, price, stock } = props.product;
     
     return (
