@@ -1,1 +1,1 @@
-# 34-6 Create Shop Component, load data and set state
+# 34-7 Component layout, use flexbox, setup area container
